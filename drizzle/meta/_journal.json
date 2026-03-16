@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1771073232390,
+      "tag": "0000_outstanding_paper_doll",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1771073352309,
+      "tag": "0001_tidy_thunderball",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1771083862676,
+      "tag": "0002_tiresome_kate_bishop",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1771214293322,
+      "tag": "0003_spicy_lord_hawal",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1772093589623,
+      "tag": "0004_charming_magdalene",
+      "breakpoints": true
+    }
+  ]
+}

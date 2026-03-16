@@ -1,0 +1,318 @@
+{
+  "weflow": {
+    "version": "1.0.3",
+    "exportedAt": 1771063994,
+    "generator": "WeFlow"
+  },
+  "session": {
+    "wxid": "wxid_test123",
+    "nickname": "小美",
+    "remark": "小美",
+    "displayName": "小美",
+    "type": "私聊",
+    "lastTimestamp": 1728950700,
+    "messageCount": 45
+  },
+  "messages": [
+    {
+      "localId": 1,
+      "createTime": 1728572476,
+      "formattedTime": "2024-10-10 23:01:16",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "我通过了你的朋友验证请求，现在我们可以开始聊天了",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 2,
+      "createTime": 1728572591,
+      "formattedTime": "2024-10-10 23:03:11",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "你好！很高兴认识你",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 3,
+      "createTime": 1728572624,
+      "formattedTime": "2024-10-10 23:03:44",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "你好呀，我也很高兴认识你",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 4,
+      "createTime": 1728572645,
+      "formattedTime": "2024-10-10 23:04:05",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "你平时喜欢做什么呢？",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 5,
+      "createTime": 1728572671,
+      "formattedTime": "2024-10-10 23:04:31",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "我喜欢看书、看电影，你呢？",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 6,
+      "createTime": 1728572702,
+      "formattedTime": "2024-10-10 23:05:02",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "我也喜欢看电影！最近有什么推荐的吗",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 7,
+      "createTime": 1728572730,
+      "formattedTime": "2024-10-10 23:05:30",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "最近看了《星际穿越》，很不错",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 8,
+      "createTime": 1728572775,
+      "formattedTime": "2024-10-10 23:06:15",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "哇，我也想看！听说很烧脑",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 9,
+      "createTime": 1728572840,
+      "formattedTime": "2024-10-10 23:07:20",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "是的，但是很值得看，剧情很震撼",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 10,
+      "createTime": 1728613800,
+      "formattedTime": "2024-10-11 10:30:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "早上好！",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 11,
+      "createTime": 1728614122,
+      "formattedTime": "2024-10-11 10:35:22",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "早上好！今天天气真好",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 12,
+      "createTime": 1728614415,
+      "formattedTime": "2024-10-11 10:40:15",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "是啊，要不要一起出去走走？",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 13,
+      "createTime": 1728614550,
+      "formattedTime": "2024-10-11 10:42:30",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "好啊，去哪里呢？",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 14,
+      "createTime": 1728614700,
+      "formattedTime": "2024-10-11 10:45:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "去公园怎么样？那里风景很美",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 15,
+      "createTime": 1728614770,
+      "formattedTime": "2024-10-11 10:46:10",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "好的，那我们下午3点见吧",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 16,
+      "createTime": 1728614820,
+      "formattedTime": "2024-10-11 10:47:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "好的！到时候见",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 17,
+      "createTime": 1728632400,
+      "formattedTime": "2024-10-11 15:30:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "我到了，你在哪里？",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 18,
+      "createTime": 1728632520,
+      "formattedTime": "2024-10-11 15:32:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "我也快到了，等我一下",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 19,
+      "createTime": 1728632700,
+      "formattedTime": "2024-10-11 15:35:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "看到你了！",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 20,
+      "createTime": 1728641400,
+      "formattedTime": "2024-10-11 18:00:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "今天玩得很开心，谢谢你",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 21,
+      "createTime": 1728641520,
+      "formattedTime": "2024-10-11 18:02:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "我也是！下次再一起出来玩吧",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 22,
+      "createTime": 1728641700,
+      "formattedTime": "2024-10-11 18:05:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "好的，一定！",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 23,
+      "createTime": 1728734400,
+      "formattedTime": "2024-10-12 20:00:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "在干嘛呢？",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 24,
+      "createTime": 1728734700,
+      "formattedTime": "2024-10-12 20:05:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "在看书，你呢？",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 25,
+      "createTime": 1728735000,
+      "formattedTime": "2024-10-12 20:10:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "我在追剧，最近有部剧超好看",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 26,
+      "createTime": 1728735300,
+      "formattedTime": "2024-10-12 20:15:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "什么剧？说来听听",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 27,
+      "createTime": 1728735600,
+      "formattedTime": "2024-10-12 20:20:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "《三体》，强烈推荐！",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    },
+    {
+      "localId": 28,
+      "createTime": 1728735900,
+      "formattedTime": "2024-10-12 20:25:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "好的，我也去看看",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 29,
+      "createTime": 1728781200,
+      "formattedTime": "2024-10-13 09:00:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "早安！",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 30,
+      "createTime": 1728781800,
+      "formattedTime": "2024-10-13 09:10:00",
+      "type": "文本消息",
+      "localType": 1,
+      "content": "早安！今天有什么计划吗？",
+      "isSend": 0,
+      "senderDisplayName": "小美"
+    }
+  ]
+}
